@@ -1,0 +1,170 @@
+{
+  "Noisy circles": {
+    "dbscan_eps": 0.25,
+    "K-Means": {
+      "ARI": -0.001991710267457272,
+      "clusters": 2,
+      "noise": 0
+    },
+    "Ward": {
+      "ARI": 0.0057516458471780435,
+      "clusters": 2,
+      "noise": 0
+    },
+    "DBSCAN": {
+      "ARI": 1.0,
+      "clusters": 2,
+      "noise": 0
+    },
+    "Gaussian Mixture": {
+      "ARI": -0.0020075170403125253,
+      "clusters": 2,
+      "noise": 0
+    },
+    "Spectral": {
+      "ARI": 1.0,
+      "clusters": 2,
+      "noise": 0
+    }
+  },
+  "Noisy moons": {
+    "dbscan_eps": 0.2,
+    "K-Means": {
+      "ARI": 0.44511216044949575,
+      "clusters": 2,
+      "noise": 0
+    },
+    "Ward": {
+      "ARI": 0.6586841756355348,
+      "clusters": 2,
+      "noise": 0
+    },
+    "DBSCAN": {
+      "ARI": 1.0,
+      "clusters": 2,
+      "noise": 0
+    },
+    "Gaussian Mixture": {
+      "ARI": 0.47228754292681935,
+      "clusters": 2,
+      "noise": 0
+    },
+    "Spectral": {
+      "ARI": 1.0,
+      "clusters": 2,
+      "noise": 0
+    }
+  },
+  "Varied blobs": {
+    "dbscan_eps": 0.2,
+    "K-Means": {
+      "ARI": 0.9471643303847477,
+      "clusters": 3,
+      "noise": 0
+    },
+    "Ward": {
+      "ARI": 1.0,
+      "clusters": 3,
+      "noise": 0
+    },
+    "DBSCAN": {
+      "ARI": 0.9439016780465769,
+      "clusters": 3,
+      "noise": 20
+    },
+    "Gaussian Mixture": {
+      "ARI": 1.0,
+      "clusters": 3,
+      "noise": 0
+    },
+    "Spectral": {
+      "ARI": 0.9820551257861589,
+      "clusters": 3,
+      "noise": 0
+    }
+  },
+  "Anisotropic blobs": {
+    "dbscan_eps": 0.25,
+    "K-Means": {
+      "ARI": 0.5720828592151161,
+      "clusters": 3,
+      "noise": 0
+    },
+    "Ward": {
+      "ARI": 0.6201029892312849,
+      "clusters": 3,
+      "noise": 0
+    },
+    "DBSCAN": {
+      "ARI": 0.9909728851572625,
+      "clusters": 3,
+      "noise": 3
+    },
+    "Gaussian Mixture": {
+      "ARI": 1.0,
+      "clusters": 3,
+      "noise": 0
+    },
+    "Spectral": {
+      "ARI": 0.9760724840361541,
+      "clusters": 3,
+      "noise": 0
+    }
+  },
+  "Blobs": {
+    "dbscan_eps": 0.35,
+    "K-Means": {
+      "ARI": 1.0,
+      "clusters": 3,
+      "noise": 0
+    },
+    "Ward": {
+      "ARI": 1.0,
+      "clusters": 3,
+      "noise": 0
+    },
+    "DBSCAN": {
+      "ARI": 1.0,
+      "clusters": 3,
+      "noise": 0
+    },
+    "Gaussian Mixture": {
+      "ARI": 1.0,
+      "clusters": 3,
+      "noise": 0
+    },
+    "Spectral": {
+      "ARI": 1.0,
+      "clusters": 3,
+      "noise": 0
+    }
+  },
+  "No structure": {
+    "dbscan_eps": 0.35,
+    "K-Means": {
+      "ARI": null,
+      "clusters": 3,
+      "noise": 0
+    },
+    "Ward": {
+      "ARI": null,
+      "clusters": 3,
+      "noise": 0
+    },
+    "DBSCAN": {
+      "ARI": null,
+      "clusters": 1,
+      "noise": 0
+    },
+    "Gaussian Mixture": {
+      "ARI": null,
+      "clusters": 3,
+      "noise": 0
+    },
+    "Spectral": {
+      "ARI": null,
+      "clusters": 3,
+      "noise": 0
+    }
+  }
+}
